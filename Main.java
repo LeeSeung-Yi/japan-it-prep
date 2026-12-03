@@ -19,9 +19,9 @@ public class Main {
         //12.2 조건문 연습
         //  1) if와 else 참과 거짓일떄
         if (age < 20) {
-            System.out.println("성인입니다.");//if: 참일때 실행
+            System.out.println("미자입니다.");//if: 참일때 실행
         } else {
-            System.out.println("미자입니다."); //else: 거짓이면 실행
+            System.out.println("성인입니다."); //else: 거짓이면 실행
         }
         //  2)else if 조건이 참과 거짓 아닌, 여러 조건일 때
         //     ex.시험점수에 따라 등급을 나눌 때 
@@ -79,5 +79,32 @@ switch (day) {
     }
         */
 
+    //12.3 반복문 공부
+    //: 동일한 특정코드를 여러번 실행하는 문법 -> for, while
+
+    //1. for문: 반벅 횟수가 정해져 있음 
+    /*  for (처음값; 조건값; 증감식) {
+            실행할 코드; -> 여기서는 i
+        }
+    */
+        for (int i = 1; i <= 5; i++) {
+            System.out.println(i);
+        }
+
+    //while문 
+    /*  
+        초기식;
+        while (조건식) {
+        반복할 코드;
     }
+     */
+        int i = 1;
+        while (i <= 5) {
+            System.out.println(i);
+            i++;//초기식, 조건식, 증감식을 와일문 바깥에 작성
+        }
+
+    }
+
+
 }
